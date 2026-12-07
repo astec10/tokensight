@@ -1,0 +1,45 @@
+name: tokensight
+services:
+  receptor:
+    image: python:3.11-slim
+    restart: unless-stopped
+    init: true
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop: [ALL]
+    command:
+      - python
+      - -B
+      - /app/receptor.py
+      - --bind
+      - 0.0.0.0
+      - --database
+      - /data/tokensight.sqlite3
+      - --key-file
+      - /run/secrets/tokensight_key
+      - --model-url
+      - http://llama-cpp:9931/v1/chat/completions
+      - --model
+      - ${TOKENSIGHT_MODEL:?Informe o ID do modelo}
+    ports:
+      - 127.0.0.1:8765:8765
+    volumes:
+      - ./receptor.py:/app/receptor.py:ro
+      - tokensight_data:/data
+    secrets: [tokensight_key]
+    networks: [access, nivus_private]
+    logging:
+      options:
+        max-size: 2m
+        max-file: "2"
+volumes:
+  tokensight_data:
+secrets:
+  tokensight_key:
+    file: ./tokensight.key
+networks:
+  access: {}
+  nivus_private:
+    external: true
+    name: ${NIVUS_PRIVATE_NETWORK:?Informe a rede privada do Nivus}

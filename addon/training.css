@@ -1,0 +1,10 @@
+* { box-sizing:border-box; }
+body { margin:0; background:#f7f8f9; color:#192735; font:16px/1.5 system-ui,sans-serif; }
+main { width:min(100% - 32px,680px); margin:36px auto; }
+h1,h2 { line-height:1.15; }
+form { display:grid; gap:10px; justify-items:start; padding:16px; border:1px solid #d8dee4; border-radius:8px; background:white; }
+button,select,input { font:inherit; max-width:100%; }
+input,select { min-height:32px; }
+label input { min-height:0; }
+button { padding:6px 12px; color:white; background:#15465e; border:1px solid #15465e; border-radius:6px; cursor:pointer; }
+:focus-visible { outline:2px solid #155e9b; outline-offset:2px; }

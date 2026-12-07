@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "TokenSight",
+  "version": "0.3.2",
+  "description": "Mede duração e tamanho dos turnos visíveis em serviços de IA autorizados.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "alarms"
+  ],
+  "optional_host_permissions": [
+    "http://127.0.0.1/*",
+    "https://chatgpt.com/*",
+    "https://claude.ai/*",
+    "https://gemini.google.com/*",
+    "https://copilot.microsoft.com/*",
+    "https://copilot.com/*",
+    "https://www.perplexity.ai/*",
+    "https://grok.com/*",
+    "https://chat.deepseek.com/*"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "action": {
+    "default_title": "TokenSight",
+    "default_popup": "popup.html"
+  }
+}

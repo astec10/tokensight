@@ -1,0 +1,24 @@
+{"id":"ts-01","tema":"programação","prompt":"Explique em duas frases o que é uma chave de dicionário em Python."}
+{"id":"ts-02","tema":"ciência","prompt":"Compare evaporação e ebulição em três itens curtos."}
+{"id":"ts-03","tema":"escrita","prompt":"Escreva um título e uma legenda curtos para uma foto de uma biblioteca vazia."}
+{"id":"ts-04","tema":"matemática","prompt":"Calcule 15% de 240 e mostre uma linha de cálculo."}
+{"id":"ts-05","tema":"organização","prompt":"Liste três itens para uma mochila de passeio de um dia."}
+{"id":"ts-06","tema":"dados","prompt":"Explique em uma frase a diferença entre média e mediana."}
+{"id":"ts-07","tema":"idiomas","prompt":"Traduza para o inglês: Vou chegar ao escritório amanhã cedo."}
+{"id":"ts-08","tema":"criatividade","prompt":"Dê três nomes para um mapa fictício sobre ilhas flutuantes."}
+{"id":"ts-09","tema":"programação","prompt":"Mostre uma função Python que recebe uma lista de nomes e retorna o primeiro nome repetido. Inclua dois exemplos."}
+{"id":"ts-10","tema":"ciência","prompt":"Explique o ciclo da água em cinco etapas, com um exemplo prático para cada uma."}
+{"id":"ts-11","tema":"escrita","prompt":"Escreva um e-mail de cerca de 120 palavras avisando a equipe que uma reunião fictícia mudou para sexta-feira."}
+{"id":"ts-12","tema":"matemática","prompt":"Demonstre como resolver 3x + 7 = 25 e confira o resultado substituindo x."}
+{"id":"ts-13","tema":"organização","prompt":"Crie um plano de três dias para organizar uma pequena biblioteca doméstica, com tarefas e tempos."}
+{"id":"ts-14","tema":"dados","prompt":"Para os valores 2, 4, 4, 7, 20, calcule média e mediana, e explique o efeito do valor extremo."}
+{"id":"ts-15","tema":"idiomas","prompt":"Ensine cinco expressões em espanhol para pedir direções. Inclua traduções e um diálogo curto."}
+{"id":"ts-16","tema":"criatividade","prompt":"Escreva uma microficção de cerca de 120 palavras sobre um relógio que anda apenas na chuva."}
+{"id":"ts-17","tema":"programação","prompt":"Desenhe um esquema lógico para um catálogo de livros com empréstimos em SQLite. Explique restrições, índices e três consultas de exemplo."}
+{"id":"ts-18","tema":"ciência","prompt":"Explique o efeito estufa para um estudante do ensino médio. Inclua os mecanismos físicos, uma analogia e as limitações da analogia."}
+{"id":"ts-19","tema":"escrita","prompt":"Revise este texto em três registros, formal, amigável e direto, e explique suas escolhas: O sistema volta na quarta e o time vai avisar quando estiver pronto."}
+{"id":"ts-20","tema":"matemática","prompt":"Modele um problema fictício de mistura de tintas com duas incógnitas. Resolva por substituição, depois por eliminação, e compare os passos."}
+{"id":"ts-21","tema":"organização","prompt":"Organize um projeto fictício de oficina de robótica para 12 alunos. Inclua cronograma, funções da equipe, materiais reutilizáveis e plano para atraso."}
+{"id":"ts-22","tema":"dados","prompt":"Crie uma tabela sintética de vendas de uma papelaria e descreva como detectar sazonalidade, valores ausentes e erros de digitação. Inclua exemplos."}
+{"id":"ts-23","tema":"idiomas","prompt":"Prepare um exercício de compreensão em português para um estudante intermediário. Inclua texto curto, seis perguntas e gabarito comentado."}
+{"id":"ts-24","tema":"criatividade","prompt":"Crie o esboço de uma história ambientada numa estação submarina. Inclua três cenas, objetivo dos personagens, conflito e duas possibilidades de final."}

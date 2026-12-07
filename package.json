@@ -1,0 +1,11 @@
+{
+  "name": "tokensight-review",
+  "version": "0.3.2",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "test": "node tests/invalidation-test.mjs && node tests/addon-test.mjs && node tests/automatic-test.mjs && node tests/training-ui-test.mjs"
+  },
+  "devDependencies": {"playwright": "1.65.1"}
+}

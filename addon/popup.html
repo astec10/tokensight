@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TokenSight</title>
+    <link rel="stylesheet" href="popup.css">
+    <script src="sites.js"></script>
+    <script src="popup.js" type="module"></script>
+</head>
+<body>
+    <header>
+        <h1>TokenSight</h1>
+        <p id="status" role="status">Carregando…</p>
+    </header>
+    <main>
+        <button id="capture" disabled>Iniciar nesta aba</button>
+        <button id="automatic" disabled>Ativar coleta automática</button>
+        <details>
+        <summary>Opções do addon</summary>
+        <p><a href="training.html" target="_blank" rel="noopener">Treinar preditor</a></p>
+        <div class="metrics">
+            <div><span>Tempo de coleta</span><strong id="duration">00:00:00</strong></div>
+            <div><span>Turnos concluídos</span><strong id="turns">0</strong></div>
+        </div>
+        <details>
+            <summary>Enviar ao notebook</summary>
+            <p id="connection"></p>
+            <form id="configuration">
+                <label for="key">Chave do receptor</label>
+                <input id="key" type="password" autocomplete="off" maxlength="256" required>
+                <button type="submit">Ativar envio</button>
+            </form>
+            <div class="secondary">
+                <button id="retry" disabled>Tentar agora</button>
+                <button id="disconnect" disabled>Desativar envio</button>
+            </div>
+        </details>
+        <div class="footer">
+            <p id="pending">0 eventos na fila</p>
+            <button id="export" disabled>Baixar JSONL</button>
+        </div>
+        </details>
+        <p id="error" role="alert" hidden></p>
+    </main>
+</body>
+</html>

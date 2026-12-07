@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Treino do TokenSight</title>
+<link rel="stylesheet" href="training.css">
+<script type="module" src="training.js"></script>
+</head>
+<body><main>
+<h1>Treino do TokenSight</h1>
+<p>Importe eventos do addon para prever bytes da resposta visível ou exemplos de uso da API para prever tokens de saída.</p>
+<form id="fit">
+<label for="files">Arquivos JSONL do addon, da API ou do exemplo sintético (opcional)</label>
+<input id="files" type="file" accept=".jsonl,application/x-ndjson" multiple>
+<label><input type="checkbox" id="queue" checked> Incluir fila atual do navegador</label>
+<button>Treinar com dados locais</button>
+</form>
+<p><label for="target">Dados do preditor</label>
+<select id="target">
+    <option value="visible_output_bytes">Navegador · bytes</option>
+    <option value="provider_output_tokens">API e exemplo sintético · tokens</option>
+</select></p>
+<p id="report" role="status"></p>
+<section id="prediction" hidden>
+<h2>Estimar uma resposta</h2>
+<form id="estimate">
+<label for="series">Provedor e modelo</label>
+<select id="series" required></select>
+<label for="input">Tamanho da pergunta em bytes</label>
+<input id="input" type="number" min="0" step="1" required>
+<div id="output-limit" hidden>
+    <label for="limit">Limite solicitado de tokens de saída</label>
+    <input id="limit" type="number" min="1" step="1" value="512" disabled>
+</div>
+<button>Estimar</button>
+</form>
+<p id="result" role="status"></p>
+<button type="button" id="download">Baixar modelo JSON</button>
+</section>
+</main></body></html>
